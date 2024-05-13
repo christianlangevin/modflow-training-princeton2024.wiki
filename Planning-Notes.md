@@ -1,6 +1,6 @@
 # Notes from April 8
 
-## Day 1
+## Day 1, Friday, May 31, 2024
 
 * Getting started with MODFLOW 6 and FloPy (2 hours – Langevin, Hughes) 
 
@@ -40,7 +40,7 @@ LUNCH
 
   * Compaction and SUBsidence (Hughes) 
 
-## Day 2 
+## Day 2, Saturday, June 1, 2024
 
 * Variable-density groundwater flow and transport (1 hours – Langevin, Panday) 
 
@@ -76,9 +76,13 @@ LUNCH
 
     * Demonstration 
 
-  * Channel component 
+  * Channel component
+
+  * Richards
 
   * Watershed component
+
+  * Seawater Intrusion Package
 
   * Linear network flow component
 
